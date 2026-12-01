@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Birthday Wishes</title>
+    <meta
+      name="description"
+      content="A sweet birthday surprise filled with love, memories, and a little magic."
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="hearts-bg" aria-hidden="true"></div>
+    <div class="confetti-layer" aria-hidden="true"></div>
+
+    <header class="topbar" aria-label="Main navigation">
+      <a class="brand" href="#top">For You</a>
+      <button class="music-btn" type="button" aria-pressed="false">♫ Be Intehaan</button>
+    </header>
+
+    <audio id="birthdaySong" preload="auto" loop>
+      <source src="music/be-intehaan.mp3" type="audio/mpeg" />
+    </audio>
+
+    <main id="top">
+      <section class="intro" aria-label="Introduction">
+        <div class="envelope" aria-hidden="true">💌</div>
+        <p class="eyebrow">A little note from me</p>
+        <h1>
+          Happy <span class="pink">Birthday</span><br />
+          <span class="pink">My Love</span>
+        </h1>
+        <p class="intro-text">
+          Every day with you feels like a beautiful memory in the making, and today is
+          your day to be celebrated in every way you deserve.
+        </p>
+        <div>
+          <a class="btn primary" href="#letter">Open my letter</a>
+        </div>
+        <p class="tiny">Made with all my heart, just for you.</p>
+      </section>
+
+      <section class="section hero" aria-labelledby="hero-title">
+        <div class="sparkle" aria-hidden="true">✦</div>
+        <h1 id="hero-title">
+          To <span id="personName">My Love</span>
+        </h1>
+        <p class="hero-text">
+          May this year bring you laughter that lingers, dreams that come true, and a love
+          that keeps growing with every passing day.
+        </p>
+        <a class="btn primary" href="#secret">See the surprise</a>
+        <div class="scroll-hint">SCROLL</div>
+      </section>
+
+      <section class="section" aria-labelledby="gallery-title">
+        <p class="eyebrow">Our favorite moments</p>
+        <h2 id="gallery-title">A little gallery of us</h2>
+        <div class="gallery" aria-label="Photo gallery">
+          <figure class="photo-card tilt-left">
+            <img src="images/dumma.jpeg" alt="Us sitting together on a bench" />
+            <figcaption>Our sweet little world</figcaption>
+          </figure>
+          <figure class="photo-card">
+            <img src="images/we.jpeg" alt="Close selfie together with a warm smile" />
+            <figcaption>That smile I adore</figcaption>
+          </figure>
+          <figure class="photo-card tilt-right">
+            <img src="images/mine.jpeg" alt="Us smiling together at a restaurant" />
+            <figcaption>Everyday magic</figcaption>
+          </figure>
+          <figure class="photo-card tilt-left">
+            <img src="images/mee.jpeg" alt="Us standing together in front of a Christmas tree" />
+            <figcaption>Moments to treasure</figcaption>
+          </figure>
+          <figure class="photo-card">
+            <img src="images/us.jpeg" alt="A close portrait of both of us smiling" />
+            <figcaption>Us, always</figcaption>
+          </figure>
+        </div>
+      </section>
+
+      <section id="letter" class="section letter-section" aria-labelledby="letter-title">
+        <article class="letter">
+          <span class="letter-icon" aria-hidden="true">💞</span>
+          <p class="eyebrow">Dear love,</p>
+          <h2 id="letter-title">Happy birthday to you</h2>
+          <p>
+            You are the kind of person who makes ordinary days lighter, brighter, and more
+            beautiful. Your heart is warm, your soul is gentle, and your presence turns every
+            moment into something worth remembering. I am so grateful for you.
+          </p>
+          <p>
+            Thank you for every happy conversation, every quiet support, every shared dream, and
+            every little thing that makes us feel like home. You deserve all the love, joy,
+            and peace in the world, and I hope this year gives you exactly that.
+          </p>
+          <p>
+            I hope you see yourself the way I do: kind, precious, unforgettable, and deeply
+            loved. May your laughter stay bright, your dreams stay bold, and your heart remain
+            wrapped in peace, warmth, and endless affection.
+          </p>
+          <p class="signature">Forever yours,</p>
+          <p class="signature">Your person</p>
+        </article>
+      </section>
+
+      <section class="section cake-section" aria-labelledby="cake-title">
+        <p class="eyebrow">A tiny celebration</p>
+        <h2 id="cake-title">Make a wish</h2>
+        <button class="cake-button" type="button" aria-label="Blow out birthday candles">
+          <div class="cake" aria-hidden="true">
+            <div class="cake-plate"></div>
+            <div class="cake-bottom"></div>
+            <div class="cake-middle"></div>
+            <div class="cake-top"></div>
+            <div class="icing"></div>
+            <div class="candles">
+              <span></span>
+              <span></span>
+              <span></span>
+            </div>
+            <div class="flames" aria-hidden="true">
+              <span class="flame"></span>
+              <span class="flame"></span>
+              <span class="flame"></span>
+            </div>
+          </div>
+        </button>
+        <div class="cake-hint">Tap the cake to blow the candles out ✨</div>
+        <p class="wish-message" aria-live="polite">May all your dreams bloom beautifully this year.</p>
+      </section>
+
+      <section id="secret" class="section secret-section" aria-labelledby="secret-title">
+        <div class="secret-card">
+          <div class="lock" aria-hidden="true">🔒</div>
+          <p class="eyebrow">A little secret</p>
+          <h2 id="secret-title">You are my favorite part of life</h2>
+          <p>
+            There are so many reasons I love you, but the biggest is how safe, happy, and at
+            peace I feel with you. You make life softer, sweeter, and much more beautiful.
+          </p>
+          <p>
+            So here is my promise: I will keep choosing you, loving you deeply, and celebrating
+            you in all the little and big moments. You are cherished beyond words.
+          </p>
+
+          <div class="secret-message" aria-live="polite">
+            <div class="big-heart" aria-hidden="true">💗</div>
+            <h3>My wish for you</h3>
+            <p>
+              I hope this year brings you all the happiness you have given others, and even a
+              little more. May your days be full of comfort, your nights full of calm, and your
+              heart full of love that never fades.
+            </p>
+            <p class="signature">Always yours, with love.</p>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer aria-label="Footer">
+      <div class="footer-heart" aria-hidden="true">❤</div>
+      <p>Happy birthday, sweetheart.</p>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
